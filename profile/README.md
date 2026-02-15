@@ -2,6 +2,8 @@
 
 This organization maintains container images using GitHub's container registry.
 
+See a full list of packages at https://github.com/orgs/tpm-containers/packages.
+
 ### TrustedComputingGroup/TPM
 
 Container information:
